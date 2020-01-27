@@ -1,0 +1,1 @@
+- Stop static rendering of page
