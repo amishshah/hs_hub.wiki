@@ -17,3 +17,24 @@ Using [Server-Sent Events](https://developer.mozilla.org/en-US/docs/Web/API/Serv
   expiresIn, // number: time in minutes until reservation invalid
 }
 ```
+
+
+## Payloads
+```js
+{
+  op, // number, the opcode (see below)
+  d, // d, the data of the payload
+}
+```
+
+### `ITEM_ADD`
+When an item is added to the hardware library. Omitted properties can be inferred from the fact the item has just been added.
+
+```
+{
+  op: 0,
+  d: {
+    itemID, itemName, itemURL, itemStock
+  }
+}
+```
