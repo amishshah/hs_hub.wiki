@@ -1,0 +1,1 @@
+- 614dc2cba8dc78b1e85b5314f659297413b7fe61, didn't change `itemToBeTakenFromLibrary` as it would have no overall effect on the item sent to the client; the number of available items doesn't change
